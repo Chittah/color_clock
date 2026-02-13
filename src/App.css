@@ -1,0 +1,43 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2b138b 0%, #ba0e1a 100%);
+  padding: 2rem;
+}
+
+p {
+  font-family: 'Courier New', monospace;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2.5rem 3.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3),
+                0 0 20px rgba(255, 255, 255, 0.2);
+  }
+  to {
+    box-shadow: 0 8px 32px rgba(207, 5, 5, 0.3),
+                0 0 40px rgba(255, 255, 255, 0.4);
+  }
+}
+
+@media (max-width: 768px) {
+  p {
+    font-size: 1.5rem;
+    padding: 1.5rem 2rem;
+  }
+}
